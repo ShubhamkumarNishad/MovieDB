@@ -1,0 +1,8 @@
+# Ignore ratings.csv so it never gets committed
+ratings.csv
+
+# Optional: ignore Python cache and virtual environments
+venv/
+*.pyc
+__pycache__/
+.env
